@@ -1,0 +1,65 @@
+Python: 3.13.5
+OpenPyXL: 3.1.5
+Raw file: /mnt/data/Non-Conformance-Reporting-data(3).xlsx
+Master file: /mnt/data/Crossrail_Quality_Master_Data(2).xlsx
+Raw SHA256: ee811a276b831e95fdb899182f685457656b5d218c76d203a58af62984f3f168
+Master SHA256: a11ed9e561bdd1cefd6c95fb1ce36b7ad767ad750e7b21b42b943a719c7389e0
+Script SHA256: 9cc250dca7eef0f0a53ca05f2da473b3aacd923a0399963e4ceb5823d245388a
+Window: 2018-01-01 inclusive; 2022-01-01 exclusive
+Run UTC: 2026-11-29T17:20:11.211397+00:00
+Checks: {'NOT TESTED': 35, 'PASS': 6107}
+Output: /mnt/data/quality_repro/Crossrail_Quality_Validation.xlsx
+NOT TESTED NCR Data! Record count: master=None; recalculated=25232; rule=Count Type=NCR; Descriptive; no independent Master benchmark.
+PASS NCR Data! Column count: master=None; recalculated=26; rule=Count header fields; Schema read directly; required mapped columns present.
+NOT TESTED NCR Data! Excluded row 25234: master=None; recalculated="{'Estimated_Cost_of_NCR': 69867161.58000001}"; rule=Type is not NCR; Inspect non-record rows.
+NOT TESTED NCR Data! Contract missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+NOT TESTED NCR Data! Site Area missing: master=None; recalculated=788; rule=Count None or empty string; Counter({'str': 24444, 'NoneType': 788})
+NOT TESTED NCR Data! PTR Number missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Type missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Subject missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Originator missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+NOT TESTED NCR Data! Organisation missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Organisation Code missing: master=None; recalculated=3611; rule=Count None or empty string; Counter({'str': 21621, 'NoneType': 3611})
+NOT TESTED NCR Data! Project Area missing: master=None; recalculated=2258; rule=Count None or empty string; Counter({'str': 22974, 'NoneType': 2258})
+NOT TESTED NCR Data! Location missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+NOT TESTED NCR Data! Required Close Out Date missing: master=None; recalculated=2; rule=Count None or empty string; Counter({'datetime': 25230, 'NoneType': 2})
+NOT TESTED NCR Data! Closed Out Date missing: master=None; recalculated=87; rule=Count None or empty string; Counter({'datetime': 25145, 'NoneType': 87})
+NOT TESTED NCR Data! Days Late missing: master=None; recalculated=2; rule=Count None or empty string; Counter({'str': 25230, 'NoneType': 2})
+NOT TESTED NCR Data! Date Initiated missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'datetime': 25232})
+NOT TESTED NCR Data! Discipline missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Estimated_Cost_of_NCR missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'int': 25205, 'float': 27})
+NOT TESTED NCR Data! FCD Classification missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+NOT TESTED NCR Data! NCR Classification,_x000D_
+	eB_Proposed_Disposition AS [Proposed_Disposition missing: master=None; recalculated=177; rule=Count None or empty string; Counter({'str': 25055, 'NoneType': 177})
+NOT TESTED NCR Data! Final_Disposition missing: master=None; recalculated=25; rule=Count None or empty string; Counter({'str': 25207, 'NoneType': 25})
+NOT TESTED NCR Data! Category missing: master=None; recalculated=3618; rule=Count None or empty string; Counter({'str': 21614, 'NoneType': 3618})
+NOT TESTED NCR Data! Status missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Root Cause missing: master=None; recalculated=3859; rule=Count None or empty string; Counter({'str': 21373, 'NoneType': 3859})
+NOT TESTED NCR Data! Stage missing: master=None; recalculated=0; rule=Count None or empty string; Counter({'str': 25232})
+NOT TESTED NCR Data! Initiator missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+NOT TESTED NCR Data! Detailed Description missing: master=None; recalculated=9; rule=Count None or empty string; Counter({'str': 25223, 'NoneType': 9})
+NOT TESTED NCR Data! Current Actioner missing: master=None; recalculated=25232; rule=Count None or empty string; Counter({'NoneType': 25232})
+PASS NCR Data! Exact duplicate excess: master=None; recalculated=0; rule=All original fields; count beyond first; No records removed.
+NOT TESTED NCR Data! Repeated PTR excess: master=None; recalculated=21253; rule=Count beyond first; preserve rows; Anonymised identifiers not unique.
+PASS NCR Data! Date Initiated invalid: master=None; recalculated=0; rule=Nonblank dates must parse; no guessing; Rows: []
+PASS NCR Data! Required Close Out Date invalid: master=None; recalculated=0; rule=Nonblank dates must parse; no guessing; Rows: []
+PASS NCR Data! Closed Out Date invalid: master=None; recalculated=0; rule=Nonblank dates must parse; no guessing; Rows: []
+PASS NCR Data! Closure before initiation: master=None; recalculated=0; rule=Closed Out Date >= Date Initiated; Rows: []
+PASS 01_NCR_2018_2021! Filtered count: master=5890; recalculated=5890; rule=START <= Date Initiated < END; 
+PASS 01_NCR_2018_2021! Missing rows: master=0; recalculated=0; rule=Set difference; 
+PASS 01_NCR_2018_2021! Unexpected rows: master=0; recalculated=0; rule=Set difference; 
+PASS 01_NCR_2018_2021! Duplicate source-row excess: master=0; recalculated=0; rule=Count beyond first; 
+PASS 06_KPI!B2 Records: master=5890; recalculated=5890; rule=Count filtered rows; 
+PASS 06_KPI!B3 Closed by 2021-12-31: master=5710; recalculated=5710; rule=Initiated <= closure < 2022-01-01; 
+PASS 06_KPI!B4 Not closed by 2021-12-31: master=180; recalculated=180; rule=Total minus valid closures; 
+PASS 06_KPI!B5 Late among closed (calendar dates): master=3007; recalculated=3007; rule=Closed by cutoff and closure calendar date > due calendar date; 
+PASS 06_KPI!B6 Estimated NCR costs: master=19733255.17; recalculated=19733255.17; rule=Sum numeric estimates; missing not imputed; not actual cost; 
+PASS 06_KPI!B7 Missing root cause: master=2; recalculated=2; rule=Count blanks; 
+PASS 06_KPI!B8 Repeated PTR occurrences beyond first: master=3017; recalculated=3017; rule=Count repeated identifiers beyond first; 
+PASS 06_KPI!B9 Exact duplicate rows: master=0; recalculated=0; rule=All 26 source fields; 
+NOT TESTED 06_KPI! Closure rate: master=None; recalculated=0.969439728353141; rule=Closed / filtered rows; Independent result; no matching Master KPI.
+NOT TESTED 06_KPI! Late closure rate: master=None; recalculated=0.5266199649737303; rule=Late / closed with valid due date; Independent result; no matching Master KPI.
+NOT TESTED 06_KPI! Median processing days: master=None; recalculated=93.0; rule=Median calendar days, closed by cutoff; Independent result; no matching Master KPI.
+NOT TESTED 06_KPI! Closed without valid due date: master=None; recalculated=0; rule=Exclude from late rate denominator; Independent result; no matching Master KPI.
+NOT TESTED 06_KPI! Missing or invalid cost: master=None; recalculated=0; rule=Count nonnumeric or missing estimates; Independent result; no matching Master KPI.
+NOT TESTED 06_KPI! Historical state certainty: master=None; recalculated=None; rule=Closure date proxy; no reopen history or due-date history; Snapshot cannot establish historical field values or actual expenditure.
